@@ -78,6 +78,7 @@ __pycache__/
 *.pyo
 *.pyd
 env/
+ENV/
 
 # Android
 *.apk
