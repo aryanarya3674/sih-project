@@ -9,6 +9,7 @@ pnpm-debug.log*
 /build
 /dist
 /.next
+/out
 
 # Environment variables
 .env
