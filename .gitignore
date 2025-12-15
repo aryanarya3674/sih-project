@@ -50,6 +50,7 @@ logs
 *.log
 npm-debug.log
 error.log
+combined.log
 
 # Runtime data
 pids
