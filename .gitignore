@@ -119,3 +119,4 @@ local.properties
 *.iml
 .idea/
 *.aab
+proguard/
