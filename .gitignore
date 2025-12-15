@@ -97,6 +97,7 @@ ENV/
 *.py[cod]
 *$py.class
 *.so
+pip-log.txt
 
 # Android
 *.apk
