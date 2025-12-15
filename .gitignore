@@ -8,6 +8,7 @@ pnpm-debug.log*
 # Production builds
 /build
 /dist
+/.next
 
 # Environment variables
 .env
