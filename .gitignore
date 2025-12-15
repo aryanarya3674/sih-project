@@ -12,6 +12,7 @@ lerna-debug.log*
 /.next
 /out
 *.prod.js
+.cache/
 
 # Environment variables
 .env
