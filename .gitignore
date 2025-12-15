@@ -48,6 +48,7 @@ $RECYCLE.BIN/
 logs
 *.log
 npm-debug.log
+error.log
 
 # Runtime data
 pids
