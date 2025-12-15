@@ -102,6 +102,7 @@ pip-delete-this-directory.txt
 .Python
 *.egg-info/
 dist/
+build/
 
 # Android
 *.apk
