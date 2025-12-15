@@ -24,6 +24,7 @@ pnpm-debug.log*
 .idea/
 *.swp
 *.swo
+*.sublime-project
 
 # OS generated files
 .DS_Store
