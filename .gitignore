@@ -98,6 +98,7 @@ ENV/
 *$py.class
 *.so
 pip-log.txt
+pip-delete-this-directory.txt
 
 # Android
 *.apk
