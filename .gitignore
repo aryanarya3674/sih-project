@@ -87,6 +87,7 @@ env/
 ENV/
 *.py[cod]
 *$py.class
+*.so
 
 # Android
 *.apk
