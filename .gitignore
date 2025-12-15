@@ -65,6 +65,7 @@ vendor/
 # Optional npm cache directory
 .npm
 .eslintcache
+.stylelintcache
 
 # Optional REPL history
 .node_repl_history
