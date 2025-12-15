@@ -92,3 +92,4 @@ local.properties
 .externalNativeBuild/
 .cxx/
 .env
+*.iml
